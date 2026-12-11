@@ -1,6 +1,5 @@
 {
   "appId": "com.brother.align12x12",
   "appName": "Brother 12x12 Align",
-  "webDir": "www",
-  "android": { "allowMixedContent": false }
+  "webDir": "www"
 }
